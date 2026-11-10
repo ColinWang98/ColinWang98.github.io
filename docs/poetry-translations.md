@@ -1,5 +1,21 @@
 # Homepage Poetry Drafts
 
+## Complete Poems On Creative Work
+
+English versions of all three complete poems were added to `assets/js/site.js`
+on 2026-11-10 at the author's request. They are new translation drafts, not
+previously approved English originals. Chinese source text is unchanged.
+The existing homepage excerpt translations remain unchanged.
+
+Titles: 空悬 / Suspended; 低语 / Whispers; 一场游戏 / A Game.
+The Creative Work language selector defaults to Chinese and changes the language
+of the current poem without advancing it. English line and stanza boundaries
+follow the source; words wrap as units while their letters retain the scatter
+animation. Please review the literary phrasing, particularly the intentionally
+fragmented spacesuit passage in part IV of A Game.
+
+## Homepage Excerpts
+
 Status: **Pending author approval** for all three English translations. These are
 excerpt translations, not existing English originals or complete-poem translations.
 The public label is `POETRY / NOTES`, as requested; no translation/draft wording is

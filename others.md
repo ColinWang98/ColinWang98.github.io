@@ -43,6 +43,10 @@ Contributor to [tuchong.com](https://tuchong.com), an online photography communi
 
 ## Poetry
 
+<div class="poem-language-switch" role="group" aria-label="Poetry language" hidden>
+  <button type="button" data-poem-language="zh" aria-pressed="true" aria-controls="poem-container" lang="zh-Hans">中文</button>
+  <button type="button" data-poem-language="en" aria-pressed="false" aria-controls="poem-container" lang="en">English</button>
+</div>
 <div id="poem-container" class="poem-stage"></div>
 
 ## Design Portfolio

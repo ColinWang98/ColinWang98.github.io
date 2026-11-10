@@ -18,7 +18,27 @@
 愚人的妻子踮着脚 住进了沙滩城堡
 战士们则不知疲倦地决斗 对手只是一颗刺梨
 饮下薄荷叶发酵的毒酒
-月亮下的倒影依旧沉寂`
+月亮下的倒影依旧沉寂`,
+      en: {
+        title: "Suspended",
+        content: `The figures in the mirror are diligent and blue
+They weave time into handkerchiefs for wiping tears
+and call it fate
+Yet fate is hidden in the dreams of night
+waiting to be forgotten another day
+"We hang a little wind out on the balcony."
+The flower children in the glass house close their eyes for a while
+On rusting streets
+men, women and children chant, their voices whispers in the wind
+lulling the dreams of an age
+The cloak of night is embroidered with rose seeds
+that bloom in sunlight into a romance entwined with thorns
+A game? A splendid play!
+The fool's wife tiptoes into a sandcastle
+while warriors duel without tiring, their opponent a single prickly pear
+They drink poisoned wine fermented from mint leaves
+The reflection beneath the moon remains still`
+      }
     },
     {
       title: "低语",
@@ -31,7 +51,20 @@
 贵族们的甲胄发出阵阵耻笑  化作阳光下的悲鸣
 巨人饮下时代的毒酒  刹那间的盎然生机
 太阳沉沉睡去 和那些生锈了的信仰一起
-消失在秋天的春风里`
+消失在秋天的春风里`,
+      en: {
+        title: "Whispers",
+        content: `"Forget those red dreams."
+A forest of steel; mist shrouds the sound of metal
+A one-eyed giant guards the last barren land
+covering the earth with unknown warnings, trying to repel civilization
+To the left! To the left!
+Crows dot the spine of the fields, mourning rusted farming tools
+The nobles' armor rings with mockery, turning to lament in the sun
+The giant drinks the poisoned wine of the age: a moment's vibrant life
+The sun sinks into sleep, together with those rusted beliefs
+vanishing into the spring wind of autumn`
+      }
     },
     {
       title: "一场游戏",
@@ -68,7 +101,44 @@
 
 （五）
 魂魄或许出走山林
-泥河偶有山雀  归家仍无期`
+泥河偶有山雀  归家仍无期`,
+      en: {
+        title: "A Game",
+        content: `(I) Swallow a fleeting joy; embrace a dying romance
+I mourn beside the spine of the fields
+Smoke, asphalt and electric sparks are pumped into the arteries of the age
+A roar, a roar drowning the affection left unspoken on my lips
+Like fireworks at the world's end: brilliant, brief
+Yet on the wall, the New Year's peachwood charms hold only a few letters
+Another year gone; the fog grows ever thicker
+
+(II)
+Once the play began, it never stopped
+People perform absurd roles, pretending to love one another
+then secretly write an electronic love letter to an android
+hoping to scrape by in a utopia steered by diodes
+After all, this present life cannot match a missed encounter
+
+
+(III)
+In the game where desires wrestle
+pain is the only faith left
+Desire flickers; surrender is the salvation of the clear-eyed
+Neon gathers, then dissolves; the world becomes a carnival
+A generation favored by the gods, for whom forgetting has become a luxury
+
+(IV)
+"Mother, will I flicker like them?"
+the man asks blankly, his face pale; the stars say nothing
+The woman lowers her head; a damaged spacesuit
+Its visor fills with mist, the flickering galaxy fades
+slowly becoming his tomb, a handful of shattered murmurs
+
+
+(V)
+Perhaps the soul wanders off into the wooded hills
+Occasionally a tit appears by the muddy river; homecoming has no date`
+      }
     }
   ];
 
@@ -214,6 +284,10 @@
     if (!container) return;
     let poemIndex = 0;
     let isAnimating = false;
+    let language = "zh";
+    let rotationTimer;
+    let scatterTimer;
+    const languageButtons = document.querySelectorAll("[data-poem-language]");
     const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const scatter = (distance) => {
       const angle = Math.random() * Math.PI * 2;
@@ -226,6 +300,18 @@
     };
     const appendCharacters = (parent, text, baseIndex) => {
       let charIndex = baseIndex;
+      if (language === "en" && /\s/.test(text)) {
+        text.split(/(\s+)/).forEach(part => {
+          if (/^\s+$/.test(part)) parent.appendChild(document.createTextNode(part));
+          else {
+            const word = document.createElement("span");
+            word.className = "poem-word";
+            charIndex = appendCharacters(word, part, charIndex);
+            parent.appendChild(word);
+          }
+        });
+        return charIndex;
+      }
       const characters = Array.from(text);
       characters.forEach((char, lineIndex) => {
         const span = document.createElement("span");
@@ -253,6 +339,7 @@
       let charIndex = 0;
 
       article.className = "poem-card poem-card--scatter";
+      article.lang = language === "en" ? "en" : "zh-Hans";
       title.className = "poem-title";
       body.className = "poem-body";
       charIndex = appendCharacters(title, poem.title, charIndex);
@@ -273,24 +360,42 @@
       return article;
     };
     const render = () => {
-      const poem = poems[poemIndex];
+      const poem = language === "en" ? poems[poemIndex].en : poems[poemIndex];
+      container.dataset.poemIndex = String(poemIndex);
       container.replaceChildren(buildPoem(poem));
       window.requestAnimationFrame(() => container.classList.add("is-ready"));
     };
-    render();
-    if (prefersReducedMotion) return;
-    window.setInterval(() => {
+    const advance = () => {
       if (isAnimating) return;
       const currentPoem = container.querySelector(".poem-card");
       isAnimating = true;
       container.classList.remove("is-ready");
       if (currentPoem) currentPoem.classList.add("is-scattering");
-      window.setTimeout(() => {
+      scatterTimer = window.setTimeout(() => {
         poemIndex = (poemIndex + 1) % poems.length;
         render();
         isAnimating = false;
       }, 1800);
-    }, 10500);
+    };
+    const restartRotation = () => {
+      window.clearInterval(rotationTimer);
+      if (!prefersReducedMotion) rotationTimer = window.setInterval(advance, 10500);
+    };
+    languageButtons.forEach(button => {
+      button.addEventListener("click", () => {
+        if (language === button.dataset.poemLanguage) return;
+        language = button.dataset.poemLanguage;
+        window.clearTimeout(scatterTimer);
+        isAnimating = false;
+        container.classList.remove("is-ready");
+        languageButtons.forEach(item => item.setAttribute("aria-pressed", String(item === button)));
+        render();
+        restartRotation();
+      });
+    });
+    document.querySelector(".poem-language-switch").hidden = false;
+    render();
+    restartRotation();
   }
 
   function initContactMenu() {

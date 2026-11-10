@@ -190,6 +190,11 @@ body.ceramic-theme::before { display: none; }
 .ceramic-theme :is(.position-title, .research-motto) { font-size: 18px; line-height: 1.6; }
 .ceramic-theme .position-title { margin: 0; font-weight: 600; }
 .ceramic-theme .research-motto { margin: 8px 0 0; padding: 0; background: none; color: var(--text-body); }
+.poem-language-switch { display: flex; width: fit-content; gap: 4px; padding: 4px; background: var(--surface-soft); border-radius: 8px; }
+.poem-language-switch button { min-height: 44px; padding: 8px 16px; border: 0; border-radius: 6px; background: transparent; color: var(--text-body); font: 600 1rem/1.4 var(--font-sans); cursor: pointer; }
+.poem-language-switch button[aria-pressed="true"] { background: var(--housing-face); color: var(--accent-strong); box-shadow: var(--key-rest); }
+.poem-word { display: inline-block; white-space: nowrap; }
+.poem-card[lang="en"] { width: 100%; min-width: 0; }
 .hero-display .research-motto em { font-style: normal; }
 .hero-wheel { position: relative; width: 224px; aspect-ratio: 1; margin: 0 auto; border: 1px solid #ffffff55; border-radius: 50%; background: linear-gradient(145deg, #e6e6e6, #dadada); box-shadow: var(--raised); }
 .hero-wheel::before { content: ""; position: absolute; inset: 18%; border: 1px solid #c5c5c5; border-radius: 50%; box-shadow: inset 2px 2px 6px #bebebe80, inset -2px -2px 6px #ffffff80; pointer-events: none; }

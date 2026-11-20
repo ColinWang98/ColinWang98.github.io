@@ -93,6 +93,15 @@ classes: homepage
   </div>
   <div class="selected-paper-list">
     <article class="selected-paper">
+      <span class="paper-venue">OzCHI '26<br>2026</span>
+      <div>
+        <h3><a href="https://dl.acm.org/doi/10.1145/3847401.3847440" target="_blank" rel="noopener noreferrer">Teleport Visualisations for Observer Reacquisition under Scenario-Level Interference: An Information-Centred Comparison</a></h3>
+        <p>Yixin Dai; Qinyang Wu; Guang Chen; Ye Jia; <strong>Yao Wang</strong>; Chen Li; Stephan Lukosch; Qing Li</p>
+        <p>Published November 20, 2026 &middot; pp. 95&ndash;119</p>
+      </div>
+      <a class="paper-link" href="https://dl.acm.org/doi/10.1145/3847401.3847440" target="_blank" rel="noopener noreferrer" aria-label="OzCHI 2026 paper DOI, opens in a new tab">DOI &nearr;</a>
+    </article>
+    <article class="selected-paper">
       <span class="paper-venue">CHI '26<br>2026</span>
       <div>
         <h3><a href="https://dl.acm.org/doi/10.1145/3772318.3791653" target="_blank" rel="noopener noreferrer">Agentic Audio Moderator vs Human Moderator in Think-Aloud Usability Testing: Results from a Randomized Controlled Trial</a></h3>

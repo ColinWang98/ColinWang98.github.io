@@ -16,6 +16,17 @@ Peer-reviewed work and research projects across HCI, XR, learning technologies, 
   </div>
 
   <div class="publication-list">
+    <article class="publication-card" id="ozchi-teleport-cite">
+      <div class="publication-year">2026</div>
+      <div>
+        <h3>Teleport Visualisations for Observer Reacquisition under Scenario-Level Interference: An Information-Centred Comparison</h3>
+        <p>Yixin Dai; Qinyang Wu; Guang Chen; Ye Jia; <strong>Yao Wang</strong>; Chen Li; Stephan Lukosch; Qing Li</p>
+        <p><strong>OzCHI '26: Proceedings of the 38th Australasian Conference on Human-Computer Interaction</strong></p>
+        <p>Published November 20, 2026. pp. 95&ndash;119.</p>
+        <div class="project-links"><a class="btn" href="https://dl.acm.org/doi/10.1145/3847401.3847440" target="_blank" rel="noopener noreferrer">View Paper &nearr;</a></div>
+      </div>
+    </article>
+
     <article class="publication-card" id="chi-moderator-cite">
       <div class="publication-year">2026</div>
       <div>

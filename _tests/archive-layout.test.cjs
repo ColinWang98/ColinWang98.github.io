@@ -35,8 +35,14 @@ test('profile retains accessible contact links without ornamental hardware', () 
   assert.doesNotMatch(profile, /device-fasteners|click-me-hint|mac-drive/);
 });
 
-test('publication chronology starts with the published CHI paper', () => {
+test('the latest OzCHI paper appears first on both publication lists', () => {
   const publications = read('publications.md');
-  assert.ok(publications.indexOf('CHI') < publications.indexOf('ICWL'));
+  const home = read('index.md');
+  const doi = 'https://dl.acm.org/doi/10.1145/3847401.3847440';
+  const chiDoi = 'https://dl.acm.org/doi/10.1145/3772318.3791653';
+  for (const page of [publications, home]) {
+    assert.ok(page.includes(doi));
+    assert.ok(page.indexOf(doi) < page.indexOf(chiDoi));
+  }
   assert.match(publications, /id="edu-metaverse-cite"/);
 });

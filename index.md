@@ -111,6 +111,15 @@ classes: homepage
       <a class="paper-link" href="https://dl.acm.org/doi/10.1145/3772318.3791653" target="_blank" rel="noopener noreferrer" aria-label="CHI 2026 paper DOI, opens in a new tab">DOI &nearr;</a>
     </article>
     <article class="selected-paper">
+      <span class="paper-venue">IEEE TLT<br>2026</span>
+      <div>
+        <h3><a href="https://ieeexplore.ieee.org/document/11816550" target="_blank" rel="noopener noreferrer">Toward Multi-Agent Scenario-Based Social Skills Training for Adolescents on the Autism Spectrum: Professionally Informed Design and Preliminary Evaluation</a></h3>
+        <p>Chen Li; Fu Zhang; Wujie Gao; Dongpu Luo; Hongming Ma; Daniel Archer; <strong>Yao Wang</strong>; Horace Ip; Wing Hong Chui</p>
+        <p>Published 2026 &middot; pp. 1&ndash;16</p>
+      </div>
+      <a class="paper-link" href="https://doi.org/10.1109/TLT.2026.3758739" target="_blank" rel="noopener noreferrer" aria-label="IEEE TLT paper DOI, opens in a new tab">DOI &nearr;</a>
+    </article>
+    <article class="selected-paper">
       <span class="paper-venue">ICWL '24<br>2025</span>
       <div>
         <h3><a href="https://link.springer.com/chapter/10.1007/978-981-96-4407-0_4" target="_blank" rel="noopener noreferrer">Towards Effective Collaborative Learning in Edu-Metaverse: A Study on Learners' Anxiety, Perception, and Behaviour</a></h3>

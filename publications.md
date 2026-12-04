@@ -38,6 +38,17 @@ Peer-reviewed work and research projects across HCI, XR, learning technologies, 
       </div>
     </article>
 
+    <article class="publication-card" id="ieee-tlt-social-skills-cite">
+      <div class="publication-year">2026</div>
+      <div>
+        <h3>Toward Multi-Agent Scenario-Based Social Skills Training for Adolescents on the Autism Spectrum: Professionally Informed Design and Preliminary Evaluation</h3>
+        <p>Chen Li; Fu Zhang; Wujie Gao; Dongpu Luo; Hongming Ma; Daniel Archer; <strong>Yao Wang</strong>; Horace Ip; Wing Hong Chui</p>
+        <p><strong>IEEE Transactions on Learning Technologies</strong></p>
+        <p>Published 2026. pp. 1&ndash;16.</p>
+        <div class="project-links"><a class="btn" href="https://ieeexplore.ieee.org/document/11816550" target="_blank" rel="noopener noreferrer">View Paper &nearr;</a><a class="btn btn--secondary" href="https://doi.org/10.1109/TLT.2026.3758739" target="_blank" rel="noopener noreferrer">DOI &nearr;</a></div>
+      </div>
+    </article>
+
     <article class="publication-card" id="edu-metaverse-cite">
       <div class="publication-year">2025</div>
       <div>

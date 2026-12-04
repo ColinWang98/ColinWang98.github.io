@@ -12,8 +12,7 @@ repository               : "ColinWang98/ColinWang98.github.io"
 url                      : "https://colinwang98.github.io"
 baseurl                  : ""
 # google analytics
-google_analytics_id      :  # get google_analytics_id from https://analytics.google.com/analytics/
-google_tag_manager_id    : GTM-582ZX6FT
+google_analytics_id      : G-SVD0NG39S0
 
 # SEO Related
 google_site_verification :  # get google_site_verification from https://search.google.com/search-console/about

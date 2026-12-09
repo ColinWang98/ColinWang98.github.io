@@ -28,3 +28,5 @@
 
 <meta http-equiv="cleartype" content="on">
 {% if page.permalink == '/deadlines/' %}<link rel="stylesheet" href="{{ '/assets/css/deadlines.css' | relative_url }}">{% endif %}
+{% if page.classes == 'homepage' %}<link rel="stylesheet" href="{{ '/assets/css/mobile-glass-ui.css' | relative_url }}?v={{ site.time | date: '%s' }}" media="(max-width: 768px)">{% endif %}
+<link rel="stylesheet" href="{{ '/assets/css/mobile-glass.css' | relative_url }}?v={{ site.time | date: '%s' }}" media="(max-width: 768px)">

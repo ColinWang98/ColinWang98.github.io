@@ -1,0 +1,108 @@
+@media (max-width: 768px) {
+  body.ceramic-theme {
+    --mobile-glass-fill: linear-gradient(145deg, #ffffffb8, #ffffff24 55%, #eff9f066), #f4f8f066;
+    --mobile-glass-rim: inset 0 1px 1px #fffffff5, inset 1px 0 1px #ffffff85, inset 0 -2px 3px #8ca69526;
+    --mobile-glass-depth: var(--mobile-glass-rim), 0 10px 26px #254d4120;
+    --mobile-glass-key: linear-gradient(165deg, #ffffffe8, #f1f9f478 49%, #dcebe986);
+    background:
+      radial-gradient(ellipse at 0 6rem, #baded480, transparent 24rem),
+      radial-gradient(ellipse at 100% 22rem, #d9def5b8, transparent 29rem),
+      linear-gradient(155deg, #f7f9f2, #edf4ef 48rem, var(--cream) 95rem);
+  }
+
+  .ceramic-theme .sidebar {
+    background: var(--mobile-glass-fill);
+    border: 1px solid #ffffffc7;
+    box-shadow: var(--mobile-glass-depth);
+  }
+
+  .ceramic-theme .hero-section { display: none; }
+  .ceramic-theme .mobile-profile {
+    display: block;
+    margin-block-end: 36px;
+    border-radius: 28px;
+    background:
+      radial-gradient(ellipse at 92% 12%, #a2cee1, transparent 62%),
+      radial-gradient(ellipse at 12% 98%, #8bcab4, transparent 64%),
+      #e1edec;
+  }
+  .mobile-profile-card { padding: clamp(20px, 6vw, 36px); }
+  .mobile-profile-fallback { background: var(--mobile-glass-fill); border-radius: 28px; }
+  .ceramic-theme .mobile-profile h1 {
+    margin: 0 0 8px;
+    font-size: clamp(2.4rem, 8vw, 4rem);
+    line-height: 1.05;
+    color: inherit;
+  }
+  .ceramic-theme .mobile-profile p { margin: 0; color: inherit; font-weight: 600; }
+  .mobile-profile-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+  .ceramic-theme .mobile-profile-actions a { text-decoration: none; }
+  .mobile-profile-fallback a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 48px;
+    padding: 0 18px;
+    border-radius: 999px;
+    background: var(--mobile-glass-key);
+    box-shadow: var(--mobile-glass-rim);
+    color: var(--text-strong);
+    font-size: 15px;
+    font-weight: 600;
+  }
+
+  .ceramic-theme :is(.publication-card, .research-card, .timeline-content, .skill-category, .photo-carousel, .design-portfolio-card, .poem-stage, .portfolio-preview) {
+    background: var(--mobile-glass-fill);
+    border: 1px solid #ffffffd9;
+    box-shadow: var(--mobile-glass-rim), 0 4px 16px #254d4112;
+  }
+
+  .ceramic-theme .masthead,
+  .ceramic-theme .navbar.is-enhanced > ul {
+    background: linear-gradient(155deg, #fff, #e6f0ec);
+    border-color: #ffffffd9;
+    box-shadow: var(--mobile-glass-depth);
+  }
+
+  .ceramic-theme .navbar.is-enhanced > ul { border-radius: 22px; }
+  .ceramic-theme .navbar .nav-submenu { background: transparent; }
+  .ceramic-theme .navbar :is(a, summary) { border-radius: 12px; }
+  .ceramic-theme .navbar a[aria-current="page"],
+  .ceramic-theme .nav-experience:has([aria-current="page"]) > summary {
+    background: linear-gradient(145deg, #f5fffb, #cbe5d9);
+    box-shadow: var(--mobile-glass-rim);
+  }
+
+  .ceramic-theme :is(.btn, .project-links .btn, .hero-actions a, .portfolio-download-btn, .carousel-btn, .portfolio-preview summary, .project-dialog-close),
+  .ceramic-theme .btn[aria-expanded="true"] {
+    background: var(--mobile-glass-key);
+    border-color: #ffffffe6;
+    border-radius: 999px;
+    box-shadow: var(--mobile-glass-rim), 0 4px 12px #23483d22;
+    transition: transform 180ms ease-out, box-shadow 180ms ease-out;
+  }
+
+  .ceramic-theme :is(.btn, .project-links .btn, .portfolio-download-btn, .carousel-btn, .portfolio-preview summary, .project-dialog-close):active {
+    translate: none;
+    transform: scale(.97);
+    box-shadow: inset 0 2px 5px #22504230, inset 0 -1px 2px #fff;
+    transition-duration: 90ms;
+  }
+
+  .ceramic-theme .project-dialog {
+    background: linear-gradient(155deg, #fafcf8, #edf5f0);
+    box-shadow: var(--mobile-glass-depth), 0 24px 64px #17342a50;
+  }
+
+  @supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+    .ceramic-theme .masthead,
+    .ceramic-theme .navbar.is-enhanced > ul {
+      background: linear-gradient(155deg, #fffffff0, #e3f0e9cb);
+      -webkit-backdrop-filter: blur(21px) saturate(1.35);
+      backdrop-filter: blur(21px) saturate(1.35);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .ceramic-theme :is(.btn, .project-links .btn, .portfolio-download-btn, .carousel-btn, .portfolio-preview summary, .project-dialog-close):active { transform: none; }
+  }
+}

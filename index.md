@@ -4,6 +4,18 @@ title: "Homepage"
 classes: homepage
 ---
 
+<section class="mobile-profile" aria-label="Profile">
+  <div class="mobile-profile-card mobile-profile-fallback">
+    <h1>Wang Yao</h1>
+    <p>HCI Researcher &amp; XR Developer</p>
+    <div class="mobile-profile-actions">
+      <a href="{{ '/publications/' | relative_url }}">Research</a>
+      <a href="#featured-research-projects">Projects</a>
+      <a href="{{ '/assets/videos/jizura.mp4' | relative_url }}">Watch video</a>
+    </div>
+  </div>
+</section>
+
 <div class="hero-section" id="hero-section">
   <div class="hero-device-label" aria-hidden="true">
     <span>PERSONAL ARCHIVE / 01</span>

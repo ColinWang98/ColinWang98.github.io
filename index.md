@@ -44,7 +44,7 @@ classes: homepage
       <section class="device-page device-info" data-device-page="projects" aria-label="Project overview" hidden>
         <p class="device-eyebrow">PROJECTS / 03</p>
         <h2>From research<br>to prototypes.</h2>
-        <ul><li><a href="#project-neonhk">Spatial Hong Kong: street-view storytelling</a></li><li><a href="#project-breathing">VR breathing training with biofeedback</a></li><li><a href="#project-moderator">AI versus human usability moderators</a></li></ul>
+        <ul><li><a href="#project-neonhk">Earshot: overhearing local conversations in VR</a></li><li><a href="#project-breathing">VR breathing training with biofeedback</a></li><li><a href="#project-moderator">AI versus human usability moderators</a></li></ul>
         <a class="btn btn--secondary" href="#featured-research-projects">Explore all projects &rarr;</a>
       </section>
       <section class="device-page device-info" data-device-page="contact" aria-label="Contact and PhD interests" hidden>
@@ -147,25 +147,28 @@ classes: homepage
 <div class="project-stream">
 <h2 id="ongoing-project">Ongoing Project</h2>
 
-<div class="paper-box" id="project-neonhk" data-project data-category="AI" data-year="now" data-period="Ongoing" data-gallery-cover="{{ '/assets/images/project-covers/spatial-hong-kong-cover.webp' | relative_url }}">
+<div class="paper-box" id="project-neonhk" data-project data-category="XR" data-year="now" data-period="Ongoing" data-gallery-cover="{{ '/assets/images/project-covers/earshot-cover.jpg' | relative_url }}">
   <div class="paper-box-text">
-    <h3>Spatial Hong Kong</h3>
+    <h3>Earshot</h3>
+    <p><strong>Exploring Localness through Overheard AI Conversations in Virtual Tourism</strong></p>
     <div class="project-tags">
-      <span class="badge">Spatial Storytelling</span>
-      <span class="badge">Street View</span>
-      <span class="badge">Urban Experience</span>
+      <span class="badge">Virtual Tourism</span>
+      <span class="badge">Conversational AI</span>
+      <span class="badge">Bidirectional Attention</span>
       <span class="badge">Hong Kong</span>
     </div>
-    <p>An interactive web experience for exploring Hong Kong through street views and spatial storytelling. Choose a street view, select a narrator, and listen to a story about a selected detail in the scene.</p>
+    <p>What can visitors learn about a neighbourhood by overhearing the people who live there? In Earshot, visitors explore 360&deg; street scenes of Hong Kong while three fictional AI residents share everyday stories and memories. Visitors can listen in or join the conversation by voice.</p>
+    <p>Attention works both ways. When a resident mentions a detail in the street, its outline lights up. When a visitor turns toward an object and lingers, the residents may bring it up in conversation. They remember earlier exchanges as visitors move between streets.</p>
+    <p>Built in Unity for Meta Quest 3, this research prototype explores how these exchanges might shape a visitor's sense of place.</p>
     <div class="project-links">
-      <a href="https://neonhk.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn">Explore Spatial Hong Kong &nearr;</a>
+      <a href="{{ '/assets/images/project-covers/earshot-architecture.png' | relative_url }}" target="_blank" rel="noopener noreferrer" class="btn">View system architecture &nearr;</a>
     </div>
   </div>
   <figure class="project-cover cover--spatial">
     <div class="project-cover-art">
-      <img class="project-cover-screen" src="{{ '/assets/spatial-hong-kong-2026-10.png' | relative_url }}" alt="Spatial Hong Kong: updated map and street-view selection interface" width="1280" height="720" loading="lazy" decoding="async">
+      <img class="project-cover-screen" src="{{ '/assets/images/project-covers/earshot-architecture.png' | relative_url }}" alt="Earshot generates street sounds from panoramas and group dialogue from local context, head direction, speech and conversation history." width="1920" height="1080" loading="lazy" decoding="async">
     </div>
-    <figcaption>Application interface</figcaption>
+    <figcaption>Earshot system architecture</figcaption>
   </figure>
 </div>
 
